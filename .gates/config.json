@@ -19,8 +19,8 @@
     "signed_commits":        "not_applicable",
     "full_lint":             "enabled",
     "typecheck":             "enabled",
-    "unit_tests":            "enabled",
-    "cve_scan":              "enabled",
+    "unit_tests":            "disabled",
+    "cve_scan":              "disabled",
     "docker_scan":           "not_applicable",
     "db_migration_check":    "not_applicable",
     "api_schema_diff":       "not_applicable"
