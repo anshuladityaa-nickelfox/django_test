@@ -1,0 +1,14 @@
+name: 'LLM PR Reviewer'
+description: 'Review Pull Requests using Groq Llama-3.3-70b'
+
+inputs:
+  github_token:
+    description: 'GITHUB_TOKEN'
+    required: true
+  groq_api_key:
+    description: 'Groq API Key'
+    required: true
+
+runs:
+  using: 'node20'
+  main: 'dist/index.js'
